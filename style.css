@@ -1,0 +1,189 @@
+* {margin: 0; padding: 0;box-sizing: border-box;}
+
+.container {width: min(1290px, 90%);margin: 0 auto;}
+
+img {max-width: 100%;height: auto;display: block;}
+
+
+/* Banner */
+.mainbanner {font-size: 0;position: relative;background: url('./assets/images/concert.jpeg') no-repeat center/cover;}
+
+.mainbanner::after {content: '';background: url('./assets/images/bottom.png') no-repeat center/cover; position: absolute;  left: 0;bottom: 0;width: 100%; height: 308px;z-index: 0;}
+
+.headersec {padding: 30px 0;text-align: center;}
+
+.imagesec .container {text-align: center;position: relative;  z-index: 1;}
+
+
+
+/* Calling section */
+.calling_all_music {padding: 70px 0;background: #f1f6ff;}
+
+.calling_all_music h2 { text-align: center;  color: #000;font-weight: 700;font-size: 30px;margin-bottom: 35px;}
+
+.calling_all_music .container {width: min(1052px, 90%);}
+
+.calling_all_music ul li {font-size: 16px;color: #000;list-style: none;margin-top: 16px;position: relative;padding-left: 18px;}
+
+.calling_all_music ul li::before {content: '';position: absolute;left: 0;top: 6px;width: 8px;height: 8px;border-radius: 50%;background-color: #ed1e46;}
+
+.calling_all_music .show_your_skill {text-align: center;}
+
+.calling_all_music .show_your_skill h3 {font-size: 16px;font-weight: 700;margin-top: 30px;}
+
+
+/* Event Card */
+
+.eventcontent {display: flex;margin-bottom: 65px;background: #fff;border-radius: 10px;overflow: hidden;box-shadow: rgba(100, 100, 111, 0.3) 0px 7px 29px;}
+
+.eventdetails {width: 43%;
+}
+
+@media (max-width:1290px) {
+  .eventdetails {
+    width: 37%;
+  }
+}
+
+.detailwrap {padding: 25px 35px;}
+
+.eventdetails .sienalogo {display: flex;gap: 25px; align-items: center;}
+
+.eventdetails .sienalogo h3 {font-size: 26px;font-weight: 500;}
+
+.tagList {display: flex;gap: 15px;margin-top: 25px;}
+
+.tagList li {font-size: 16px;padding: 10px 15px;border-radius: 20px;background: #ed1e46;color: #fff;}
+
+/* Event sub details */
+.eventsubdetails {display: flex;flex-wrap: wrap;padding: 25px 35px;gap: 25px 20px;border-top: 1px solid #dadada;border-bottom: 1px solid #dadada;}
+
+.eventsubdetails li {display: flex;gap: 10px;align-items: center;font-size: 16px;}
+
+.eventsubdetails .location {width: 100%;}
+
+/* Description */
+.eventdesc {width: min(850px, 100%);margin: auto;}
+
+.eventdesc h2 {font-size: 30px;font-weight: 700;margin-bottom: 30px;text-align: center;}
+
+.eventdesc p {font-size: 16px;line-height: 22px;margin-bottom: 15px;}
+
+.eventdesc ol {padding-left: 20px;margin: 15px 0 25px;}
+
+.eventdesc ol li + li {margin-top: 15px;}
+
+/* Button */
+
+
+.applybtn {display: flex;justify-content: center;margin-top: 40px;}
+
+.applybtn a {display: inline-block;font-size: 18px;font-weight: 600;  color: #fff;padding: 17px 60px;  background: #ed1e46; border-radius: 6px; text-decoration: none;}
+
+/* Winner Section */
+
+
+.winnersec {  width: min(1130px, 94%);margin: 60px auto 0;padding: 25px 20px;background: #fff;position: relative; overflow: hidden;box-shadow: rgba(0,0,0,0.15) 0px 4px 13px;display: flex;justify-content: space-between; align-items: center;gap: 30px;flex-wrap: wrap;  z-index: 1;}
+
+.winnersec::before {content: "";position: absolute; top: -60px;left: -120px;width: 320px;height: 320px; background: #ed1e46;border-radius: 50%;opacity: 0.15; z-index: 0; }
+
+/* Content */
+
+.winnersec .leftsec,
+.winnersec .rightsec {position: relative;z-index: 2;}
+
+/* LEFT (VIDEO) */
+
+.winnersec .leftsec {width: 45%;}
+
+._videosecwrap {width: 100%; aspect-ratio: 16/9;overflow: hidden;border-radius: 10px;border: 2px solid #f1f6ff;}
+
+/* Video styling */
+
+
+._videosecwrap video {width: 100%;height: 100%;object-fit: cover; border-radius: 10px;}
+
+/* RIGHT (TEXT) */
+
+
+.winnersec .rightsec { width: 50%;}
+
+.winnersec .rightsec p {font-size: 25px;font-weight: 600;line-height: 35px; color: #1d212c;}
+
+.winnersec .rightsec p span {display: block;}
+
+.winnersec .rightsec .redtext {font-size: 35px; color: #ed1e46;margin-top: 10px;}
+
+/* BUTTON */
+.applybtn button {margin-top: 25px;font-size: 18px;font-weight: 600;color: #fff;padding: 17px 60px;background: #ed1e46; border: none;border-radius: 6px;cursor: not-allowed;}
+
+/* -------- Responsive------- */
+
+@media (max-width: 1024px) {
+  .winnersec {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .winnersec .leftsec,
+  .winnersec .rightsec {
+    width: 100%;
+  }
+
+  .winnersec .rightsec p {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .winnersec .rightsec .redtext {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 600px) {
+  .winnersec {
+    padding: 15px;
+  }
+
+  .applybtn button {
+    padding: 14px 30px;
+    font-size: 16px;
+  }
+}
+/* Footer */
+
+
+.copysec {padding: 25px 0;}
+
+.copysec p {text-align: center;font-size: 13px;font-weight: 600;}
+
+/* Responsive */
+
+
+@media (max-width: 1024px) {
+  .eventcontent {
+    flex-direction: column;
+  }
+
+  .eventdetails,
+  .winnersec .leftsec,
+  .winnersec .rightsec {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .calling_all_music h2,
+  .eventdesc h2 {
+    font-size: 22px;
+  }
+}
+
+
+
+
+
+
+
+
+
